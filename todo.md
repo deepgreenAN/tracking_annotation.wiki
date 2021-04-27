@@ -1,0 +1,3 @@
+- multi trackerを追加
+- frame_numberを直接指定できるようにする(テキストボックス・スクロールバー)
+- [GoTurn Tracker](https://github.com/amoudgl/pygoturn)のトラッカーを追加
