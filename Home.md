@@ -1,1 +1,2 @@
-This is Home
+- [help](https://github.com/deepgreenAN/tracking_annotation/wiki/help)
+- custom tracker
